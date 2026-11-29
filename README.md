@@ -505,3 +505,10 @@ package tests, local packaging guidance, and required desktop smoke tests.
 - [Vue.js](https://github.com/vuejs/core) - The Progressive JavaScript Framework
 - [daisyUI](https://github.com/saadeghi/daisyui) - Tailwind CSS components
 - [Tailwind CSS](https://tailwindcss.com) - Utility-first CSS framework
+
+
+---
+
+## Project overview page
+
+See the responsive [project overview](./project.html).
